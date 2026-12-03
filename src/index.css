@@ -1,0 +1,57 @@
+@import "tailwindcss";
+@source "./";
+
+@font-face {
+    font-family: "reg";
+    src: url("/fonts/reg.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "dot";
+    src: url("/fonts/Dot.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --bg: #f7f8f9;
+    --surface: #fff;
+    --muted-bg: rgb(0 0 0 / 3%);
+    --text: #121212;
+    --muted-text: rgb(18 15 18 / 66%);
+    --accent: #3460ff;
+    --on-accent: #fff;
+    --accent-soft: color-mix(in srgb, var(--accent) 8%, var(--surface));
+    --border-10: rgb(0 0 0 / 10%);
+    --border-20: rgb(0 0 0 / 20%);
+    --warn: #c10007;
+}
+
+@theme inline {
+    --color-bg: var(--bg);
+    --color-surface: var(--surface);
+    --color-muted-bg: var(--muted-bg);
+    --color-text: var(--text);
+    --color-muted-text: var(--muted-text);
+    --color-accent: var(--accent);
+    --color-on-accent: var(--on-accent);
+    --color-accent-soft: var(--accent-soft);
+    --color-border-10: var(--border-10);
+    --color-border-20: var(--border-20);
+    --color-warn: var(--warn);
+    --font-sans: "Inter", "Segoe UI", sans-serif;
+
+
+    --font-reg: "reg", Arial, Helvetica, sans-serif;
+    --font-dot: "dot", sans-serif;
+}
+
+body {
+    font-family: "reg", Arial, Helvetica, sans-serif;
+    @apply bg-bg text-text
+
+}
